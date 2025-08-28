@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drift King - Play Online Game | 80games.online</title>
+    <link rel="canonical" href="https://80games.online/">
+    <meta name="description" content="Play Drift King, an exciting online racing game. Experience realistic drifting mechanics and compete on challenging tracks. Free to play now!">
+    <meta name="keywords" content="game online, Drift King, online racing game, free online games, play games online">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+    <!-- Tailwind Configuration for Apple-style colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        apple: {
+                            bg: '#f5f5f7',
+                            text: '#1d1d1f',
+                            light: '#86868b',
+                            accent: '#0071e3',
+                            card: '#ffffff',
+                            border: '#d2d2d7'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .game-shadow {
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            }
+            .nav-shadow {
+                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            }
+        }
+    </style>
+</head>
+<body class="bg-apple-bg text-apple-text font-sans min-h-screen flex flex-col">
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 bg-apple-card nav-shadow">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="/" class="text-xl font-semibold flex items-center gap-2">
+                <i class="fa fa-gamepad text-apple-accent"></i>
+                <span>80games.online</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-6">
+                <a href="#" class="hover:text-apple-accent transition-colors">Home</a>
+                <a href="#games" class="hover:text-apple-accent transition-colors">Games</a>
+                <a href="#categories" class="hover:text-apple-accent transition-colors">Categories</a>
+                <a href="#about" class="hover:text-apple-accent transition-colors">About</a>
+            </nav>
+            
+            <button class="md:hidden text-apple-text text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+        <!-- Hero Section -->
+        <section class="py-8 md:py-12">
+            <div class="container mx-auto px-4">
+                <h1 class="text-3xl md:text-5xl font-bold mb-4">Drift King</h1>
+                <p class="text-xl md:text-2xl text-apple-light mb-8">Experience the thrill of high-speed drifting in this realistic racing simulation</p>
+                
+                <!-- Game IFRAME Container -->
+                <div class="bg-apple-card rounded-xl overflow-hidden game-shadow mb-10">
+                    <div class="relative" style="padding-top: 56.25%;"> <!-- 16:9 Aspect Ratio -->
+                        <iframe 
+                            src="https://www.onlinegames.io/games/2024/unity/drift-king/index.html" 
+                            class="absolute top-0 left-0 w-full h-full border-0"
+                            title="Drift King - Online Racing Game"
+                            allowfullscreen
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Game Details Section -->
+        <section class="py-6 bg-apple-card">
+            <div class="container mx-auto px-4">
+                <h2 class="text-2xl md:text-3xl font-bold mb-6">About Drift King</h2>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="md:col-span-2">
+                        <p class="mb-4">Drift King is an immersive online racing game that puts your drifting skills to the test. With realistic physics and stunning graphics, you'll feel every turn as you navigate through challenging tracks.</p>
+                        
+                        <p class="mb-4">Customize your car, master different drifting techniques, and compete against other players to climb the global leaderboards. Whether you're a casual player or a racing enthusiast, Drift King offers an exciting experience for all skill levels.</p>
+                        
+                        <h3 class="text-xl font-semibold mt-6 mb-3">Game Features</h3>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>Realistic drift physics and handling</li>
+                            <li>Multiple tracks with varying difficulty levels</li>
+                            <li>Car customization options</li>
+                            <li>Global leaderboards</li>
+                            <li>Free to play with optional in-game purchases</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-apple-bg p-5 rounded-lg border border-apple-border">
+                        <h3 class="text-xl font-semibold mb-3">Game Information</h3>
+                        <table class="w-full">
+                            <tbody>
+                                <tr class="border-b border-apple-border">
+                                    <td class="py-2 text-apple-light">Genre</td>
+                                    <td class="py-2 text-right">Racing / Drifting</td>
+                                </tr>
+                                <tr class="border-b border-apple-border">
+                                    <td class="py-2 text-apple-light">Platform</td>
+                                    <td class="py-2 text-right">Browser</td>
+                                </tr>
+                                <tr class="border-b border-apple-border">
+                                    <td class="py-2 text-apple-light">Release Date</td>
+                                    <td class="py-2 text-right">2024</td>
+                                </tr>
+                                <tr class="border-b border-apple-border">
+                                    <td class="py-2 text-apple-light">Engine</td>
+                                    <td class="py-2 text-right">Unity</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 text-apple-light">Rating</td>
+                                    <td class="py-2 text-right">
+                                        <i class="fa fa-star text-yellow-400"></i>
+                                        <i class="fa fa-star text-yellow-400"></i>
+                                        <i class="fa fa-star text-yellow-400"></i>
+                                        <i class="fa fa-star text-yellow-400"></i>
+                                        <i class="fa fa-star-half-o text-yellow-400"></i>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- More Games Section (for future expansion) -->
+        <section id="games" class="py-12">
+            <div class="container mx-auto px-4">
+                <h2 class="text-2xl md:text-3xl font-bold mb-8">More Online Games</h2>
+                
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Game Card 1 - Placeholder for future game -->
+                    <div class="bg-apple-card rounded-xl overflow-hidden game-shadow transition-transform hover:-translate-y-1">
+                        <div class="h-48 bg-apple-light flex items-center justify-center">
+                            <i class="fa fa-gamepad text-5xl text-white"></i>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-semibold text-lg mb-1">Coming Soon</h3>
+                            <p class="text-apple-light text-sm mb-3">New exciting game arriving next month</p>
+                            <a href="#" class="text-apple-accent text-sm hover:underline">Learn more</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Game Card 2 - Placeholder for future game -->
+                    <div class="bg-apple-card rounded-xl overflow-hidden game-shadow transition-transform hover:-translate-y-1">
+                        <div class="h-48 bg-apple-light flex items-center justify-center">
+                            <i class="fa fa-gamepad text-5xl text-white"></i>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-semibold text-lg mb-1">Coming Soon</h3>
+                            <p class="text-apple-light text-sm mb-3">New exciting game arriving next month</p>
+                            <a href="#" class="text-apple-accent text-sm hover:underline">Learn more</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Game Card 3 - Placeholder for future game -->
+                    <div class="bg-apple-card rounded-xl overflow-hidden game-shadow transition-transform hover:-translate-y-1">
+                        <div class="h-48 bg-apple-light flex items-center justify-center">
+                            <i class="fa fa-gamepad text-5xl text-white"></i>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-semibold text-lg mb-1">Coming Soon</h3>
+                            <p class="text-apple-light text-sm mb-3">New exciting game arriving next month</p>
+                            <a href="#" class="text-apple-accent text-sm hover:underline">Learn more</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Game Card 4 - Placeholder for future game -->
+                    <div class="bg-apple-card rounded-xl overflow-hidden game-shadow transition-transform hover:-translate-y-1">
+                        <div class="h-48 bg-apple-light flex items-center justify-center">
+                            <i class="fa fa-gamepad text-5xl text-white"></i>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-semibold text-lg mb-1">Coming Soon</h3>
+                            <p class="text-apple-light text-sm mb-3">New exciting game arriving next month</p>
+                            <a href="#" class="text-apple-accent text-sm hover:underline">Learn more</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Categories Section -->
+        <section id="categories" class="py-12 bg-apple-card">
+            <div class="container mx-auto px-4">
+                <h2 class="text-2xl md:text-3xl font-bold mb-8">Game Categories</h2>
+                
+                <div class="flex flex-wrap gap-4">
+                    <a href="#" class="px-6 py-3 bg-apple-bg rounded-full hover:bg-apple-accent hover:text-white transition-colors">Racing</a>
+                    <a href="#" class="px-6 py-3 bg-apple-bg rounded-full hover:bg-apple-accent hover:text-white transition-colors">Action</a>
+                    <a href="#" class="px-6 py-3 bg-apple-bg rounded-full hover:bg-apple-accent hover:text-white transition-colors">Adventure</a>
+                    <a href="#" class="px-6 py-3 bg-apple-bg rounded-full hover:bg-apple-accent hover:text-white transition-colors">Puzzle</a>
+                    <a href="#" class="px-6 py-3 bg-apple-bg rounded-full hover:bg-apple-accent hover:text-white transition-colors">Strategy</a>
+                    <a href="#" class="px-6 py-3 bg-apple-bg rounded-full hover:bg-apple-accent hover:text-white transition-colors">Sports</a>
+                    <a href="#" class="px-6 py-3 bg-apple-bg rounded-full hover:bg-apple-accent hover:text-white transition-colors">Simulation</a>
+                    <a href="#" class="px-6 py-3 bg-apple-bg rounded-full hover:bg-apple-accent hover:text-white transition-colors">Arcade</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Section -->
+        <section id="about" class="py-12">
+            <div class="container mx-auto px-4 max-w-3xl">
+                <h2 class="text-2xl md:text-3xl font-bold mb-6">About 80games.online</h2>
+                <p class="mb-4">80games.online is your destination for high-quality online games. We curate the best gaming experiences across various categories, bringing you hours of entertainment directly in your browser.</p>
+                <p>Our collection is constantly growing, with new games added regularly. All games are free to play, with no downloads or installations required. Simply visit our site and start playing instantly!</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-apple-card border-t border-apple-border py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-semibold mb-4">80games.online</h3>
+                    <p class="text-apple-light text-sm">Your source for the best online games. Play instantly, no downloads required.</p>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-apple-light hover:text-apple-accent">Home</a></li>
+                        <li><a href="#games" class="text-apple-light hover:text-apple-accent">All Games</a></li>
+                        <li><a href="#categories" class="text-apple-light hover:text-apple-accent">Categories</a></li>
+                        <li><a href="#about" class="text-apple-light hover:text-apple-accent">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Legal</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-apple-light hover:text-apple-accent">Privacy Policy</a></li>
+                        <li><a href="#" class="text-apple-light hover:text-apple-accent">Terms of Service</a></li>
+                        <li><a href="#" class="text-apple-light hover:text-apple-accent">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Connect With Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-apple-light hover:text-apple-accent text-xl"><i class="fa fa-facebook"></i></a>
+                        <a href="#" class="text-apple-light hover:text-apple-accent text-xl"><i class="fa fa-twitter"></i></a>
+                        <a href="#" class="text-apple-light hover:text-apple-accent text-xl"><i class="fa fa-instagram"></i></a>
+                        <a href="#" class="text-apple-light hover:text-apple-accent text-xl"><i class="fa fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-apple-border mt-8 pt-6 text-center text-apple-light text-sm">
+                <p>&copy; 2024 80games.online. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Simple JavaScript for interactivity -->
+    <script>
+        // Mobile menu toggle (basic implementation)
+        document.querySelector('button.md\\:hidden').addEventListener('click', function() {
+            // In a full implementation, this would toggle a mobile menu
+            alert('Mobile menu would open here in a complete implementation');
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Add subtle animation when game cards are in view
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-4');
+                }
+            });
+        }, { threshold: 0.1 });
+        
+        document.querySelectorAll('.game-shadow').forEach(card => {
+            card.classList.add('transition-all', 'duration-500', 'opacity-0', 'translate-y-4');
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
